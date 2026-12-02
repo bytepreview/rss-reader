@@ -2,6 +2,7 @@
     "name": "bytepreview/rss-reader",
     "description": "A lightweight PHP RSS/Atom reader for BytePreview.",
     "type": "project",
+    "license": "MIT",
     "require": {
         "php": "^8.4",
         "ext-curl": "*",
